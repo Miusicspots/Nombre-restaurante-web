@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+    
+<head>
+    <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Sistema Restaurante</title>
+</head>
+<body>
+    <header>
+        <!--barra superior-->
+        <div class="top-bar">   
+            <div class="logo">
+                <a href="#"><img src="img/logo.jpg" alt="logo" width="100"></a>
+                
+            </div>
+            <div class="top-buttons">
+                <a href="#" class="btn-pedir">🛒 Pedir a Domicilio</a>
+            </div>
+        </div>
+        <!--barra inferior-->
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Menú</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                </ul>
+        </nav>
+    </header>
+        <!--banner publicitario-->
+            <div class="banner-carrusel">
+                <button class="btn-carrusel prev" onclick="cambiarImagen(-1)">&#10094;</button>
+                <img id="banner-img" src="img/1.jpg" alt="banner" width="100%">
+                <button class="btn-carrusel next" onclick="cambiarImagen(1)">&#10095;</button>
+            </div>
+            <div class="banner-text">
+        <h1></h1>
+        <!--caja-promo-->    
+        <div class="promo-card">
+                    <h1>🍜 Ya llego el mes del ramen 🍜</h1>
+                    <div class="promo-header">
+                    </div class="promo-image">
+                        <video autoplay muted loop width="100%">
+                            <source src="img/banner.mp4" type="video/mp4"> 
+                        </div>
+                    <div class="promo-title-group">
+                        <h2 class="promo-title"></h2>
+                        <p class="promo-subtitle"></p>
+                    </div>
+            </div>   
+        <!--seccion inferiro-->
+        <div class="promo-body">
+            <p class="promo-description">
+                Descubre nuestra deliciosa selección de platos.
+            </p>
+            <!--button class="btn-promo">Pedir</button-->
+        </div>
+    </div>  
+    <div class="platillo-card-demo">
+        <div class="platillo-overlay">
+            <h3>Entradas</h3>
+            <button class="btn-variedad"> Ver variedad</button>
+        </div>
+    </div>
+    <!--botones redes sociales-->
+    <div class="redes-flotantes">
+        <a href="https://wa.me/5211111111" class="btn-red whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=100086106215414" class="btn-red facebook" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+    </div>
+    <script src="js/script.js"></script> 
+</body>
+</html>

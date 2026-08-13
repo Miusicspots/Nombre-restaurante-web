@@ -1,0 +1,316 @@
+header {
+    background-color: black;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+.nvbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.nvbar .logo {
+    display: flex;
+    justify-content: center;
+    width: 150px;
+    height: 100px;
+}
+
+.logo img {
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    height: auto;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.main-nav {
+    background-color: #0d0e15;
+    border-top: 7px solid #FFFDF5;
+    padding: 10px 20px;
+    
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00C8FF;
+}
+.btn-pedir{
+    background-color: #FFFDF5;
+    color: black;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top: 65px;
+    right: 5px;
+    transform: translateY(-50%);
+}
+
+.btn-pedir:hover {
+    transform: translateY(-50%) scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 200, 255, 0.596);
+}
+
+.btn-pedir {
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;    
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+.banner {
+    width: 100%;
+    height: 20%;                                                                                                                       
+    overflow: hidden;
+}
+
+.banner video {
+    width: 100%;
+    height: auto;
+    max-height: 800px;
+    object-fit: cover;
+    display: block;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0e15;
+}
+
+h1 {
+    font-family:Arial bold, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    text-decoration: none;
+    text-transform: none;
+    color: black;
+    text-align: center;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+}
+/* contenedor principal */
+.promo-card {
+    max-width: 900px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    font-family: 'segoe ui', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif sans-serif;
+    margin: 20px auto;
+}
+
+/* seccion superior con degradado */
+.promo-header {
+    background: linear-gradient(135deg, #fba128 0%, #f7c844 100%);
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/*img cel*/
+.promo-image img {
+    width: 140px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.2));
+}
+
+/* titulo principal */
+.promo-title-group h2 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+    color: #4a3427;
+    line-height: 1.15;
+}
+
+/*subtitulo*/
+.promo-title-group .subtitle {
+    margin-top: 12px;
+    margin-bottom: 0;
+    font-size: 15px;
+    color: #4a3427;
+    line-height: 1.4;
+}
+
+/* seccion inferiror con fondo blanco */
+.promo-body {
+    padding: 25px 35px 35px 35px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+/* parrafo explicativo */
+.promo-description {
+    margin: 0 0 25px 0;
+    font-size: 16px;
+    color: #333333; 
+    line-height: 1.5;
+}
+
+/*boton inferior*/
+.btn-promo {
+    width: 100%;
+    padding: 14px 20 px;
+    background-color: #cbe4f7;
+    color: #1e3a5f;
+    border: none;
+    border-radius: 12px;    
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-promo:hover {
+    background-color: #b5d8f3;
+    transform: translateY(-1px);
+}
+
+.btn-promo:active {
+    transform: traslateY(0);
+}
+
+.banner-carrusel {
+    position: relative;
+    width: 100%;
+}
+
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+    z-index: 10;
+}
+
+.btn-carrusel:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev { left: 15px;}
+.next { right: 15px;}
+
+/*menu individual*/
+.platillo-card-demo {
+    position: relative;
+    width: 340px;
+    height: 190px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px auto;
+    background-image: url('/img/Restaurante.jpg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+/*capa obscura cristalino*/
+.platillo-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background 0.3s ease;
+}
+
+.platillo-card-demo:hover .platillo-overlay {
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.platillo-overlay h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.btn-variedad {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border: 1.5px solid #ffffff;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+
+.btn-variedad:hover {
+    background: #ffffff;
+    color: #000000;
+}
+/*redes sociales*/
+.redes-flotantes {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;    
+    display: flex;
+    flex-direction: column; /*alineacion vertical*/
+    gap: 12px;              /*espacion entre botones*/
+    z-index: 9999;          /*frente a otros elementos*/
+}
+.btn-red {
+    width: 50px;            /*ancho boton*/
+    height: 50px;           /*alto*/
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 24px;        /*tamaño de logo*/
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: trasnsform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-red:hover {
+    transform: scale(1.12);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+.btn-red.whatsapp {
+    background-color: #25d366;
+}
+.btn-red.facebook {
+    background-color: #1877f2;
+}
